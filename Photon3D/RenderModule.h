@@ -1,7 +1,11 @@
 #pragma once
 
+struct RenderScene
+{
 
-static class RenderModule
+};
+
+class RenderModule
 {
 public:
 	bool initModule();

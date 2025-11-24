@@ -141,10 +141,12 @@
     <ClInclude Include="includes\GLFW\glfw3native.h" />
     <ClInclude Include="LinkTest.h" />
     <ClInclude Include="RenderModule.h" />
+    <ClInclude Include="ScreenManager.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="LinkTest.cpp" />
     <ClCompile Include="RenderModule.cpp" />
+    <ClCompile Include="ScreenManager.cpp" />
   </ItemGroup>
   <ItemGroup>
     <Library Include="libs\glfw3.lib" />
